@@ -1,0 +1,790 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Ubuntu:wght@400;500;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+}
+/*NAV-BAR...INICIO*/
+html{
+    scroll-behavior: smooth;
+}
+.max-width{
+    max-width:1300px;
+    padding:0 80px;
+    margin:auto;
+}
+.navbar{
+    position:fixed;
+    width:100%;    
+    padding:30px 0;
+    font-family:'Ubuntu', sans-serif;
+    z-index:999;
+    transition: all 0.3s ease;
+}
+.navbar.sticky{
+     background:#00804b;
+     padding:15px 0;
+}
+.navbar.sticky .menu a span{
+    color:#fff;
+}
+.navbar .max-width{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.navbar .logo a{
+    color:#fff;
+    font-size:35px;
+    font-weight:500;
+}
+.navbar .logo a span{
+    color:#00804b;
+}
+.navbar .menu a span{
+    color:#00804b;
+    font-size:20px;
+
+}
+.navbar.sticky .logo a span{
+    color: #fff;
+    transition: all 0.3s ease;
+}
+.navbar .menu li{
+    list-style:none;
+    display:inline-block;
+} 
+.navbar .menu li a{
+    color:#ffffff;
+    font-size:18px;
+    font-weight:500;
+    margin-left:25px;
+    transition: color 0.2s ease;
+}
+.navbar .menu li a:hover{
+    color:#00804b;
+}
+.navbar.sticky .menu li a:hover{
+    color:#fff;
+}
+.scroll-up-btn{
+    position:fixed;
+    width:41px;
+    height:45px;
+    right:30px;
+    bottom:30px;
+    text-align:center;
+    line-height:50px;
+    color:#fff;
+    background:#00804b;
+    border-radius:6px;
+    font-size:30px;
+    z-index:9999;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+.scroll-up-btn.show{
+    opacity: 1;
+    pointer-events: auto;
+    bottom:7px;
+  
+}
+/*Sessão Whatsapp*/
+
+#whatsapp-icon{
+    position: fixed;
+    bottom: 62px;
+    right: 20px;
+    z-index: 1000;
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+
+/*Home-inicio*/
+
+.home{
+    display:flex;
+    background-color:#000000e7;
+    height:100vh;
+    color:rgb(255, 255, 255);
+    min-height: 500px;
+    font-family:'Ubuntu', sans-serif;
+}
+.home .max-width{
+    margin:auto 0 auto 20px;
+}
+.home .home-content .text-1{
+    font-size: 27px;
+}
+.home .home-content .text-2{
+    font-size: 75px;
+    font-weight: 500;
+    margin:-3px;
+}
+.home .home-content .text-3{
+    font-size: 40px;
+    margin: 5px 0;
+}
+.home .home-content .text-3 span{
+    color:#00804b;
+    font-weight: 500;
+}
+.home .home-content a {
+    display: inline-block;
+    background:#00804b;
+    color:#fff;
+    font-size:25px;
+    padding: 10px 36px;
+    margin-top: 20px;
+    border-radius:6px;
+    border: 2px solid #00804b;
+}
+.home .home-content a:hover{
+    color:#00804b;
+    background:none;
+}
+
+
+/*MENU MOBILE*/
+
+.menu-btn{
+    color:#fff;
+    font-size:26px;
+    cursor:pointer;
+    display: none;
+}
+
+/*TODOS CODIGOS SIMILARES*/
+
+section{
+    padding: 100px 0;
+}
+section .title{
+    font-family:'Ubuntu', sans-serif;
+    text-align: center;
+    font-size: 40px;
+    font-weight:500;  
+    margin-bottom:60px;
+    padding-bottom:20px;
+    position:relative;  
+}
+section .title::before{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:50%;
+    width:180px;
+    height:3px;
+    background:#111;
+    transform: translateX(-50%);
+}
+section .title::after{
+    position:absolute;
+    bottom:-12px;
+    left:50%;    
+    font-size: 20px;
+    background:#fff;
+    color:#00804b;
+    padding:5px;
+    transform: translateX(-50%)
+}
+
+.about, .services, .skills, .contact, footer{
+    font-family:'roboto', sans-serif;    
+}
+.about .about-content,
+.services .serv-content,
+.skills .skills-content,
+.contact .contact-content{
+    display: flex;
+    flex-wrap: wrap;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/*SESSÃO SOBRE*/
+
+.about .title::after{
+    content:"Who I am?";
+}
+.about .about-content .left{
+    width:45%;
+}
+.about .about-content .right{
+    width:55%;
+}
+.about .about-content .right .text{
+    font-size:25px;
+    font-weight: 500;
+    margin-bottom:10px;    
+}
+.about .about-content .right .text span{
+    color:#00804b;
+}
+.about .about-content .right p{
+    text-align: justify;
+}
+.about .about-content .right a{
+    display: inline-block;
+    background:#00804b;
+    color:#fff;
+    font-size:20px;
+    font-weight:500px;
+    padding: 10px 30px;
+    margin-top: 20px;
+    border-radius:6px;
+    border: 2px solid #00804b;
+    transition: all 0.3s ease;
+}
+.about .about-content .right .perfil-externo{ 
+    all:unset;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width:90%; 
+    margin-top:30px;       
+}
+.about .about-content .right .perfil-externo .cv-download {
+    padding-top: 13px;
+}
+
+.about .about-content .right .perfil-externo .btn-linkedin{
+    all: unset;
+    padding-top: 27px;
+    padding-left:10px; /*para deixar um pouco mais afastado do link do curriculo */
+    cursor: pointer;
+    transition: transform 0.2s ease; /* Efeito de transição suave para a transformação */
+}
+
+.about .about-content .right .perfil-externo .btn-linkedin img{
+    width:100%;
+    height:auto;
+}
+
+.about .about-content .right .perfil-externo .btn-linkedin:hover {
+    transform:scale(1.1);
+}
+
+.about .about-content .right .perfil-externo .btn-github{
+    all: unset;
+    padding-top: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease; /* Efeito de transição suave para a transformação */
+}
+
+.about .about-content .right .perfil-externo .btn-github img{
+    width:100%;
+    height:auto;
+}
+
+.about .about-content .right .perfil-externo .btn-github:hover{
+    transform:scale(1.1);
+}
+.about .about-content .right a:hover{
+    color:#00804b;
+    background:none;
+}
+.about .about-content .left img{
+    width:400px;
+    height:400px;
+    object-fit:cover;
+    border-radius:6px;
+}
+
+/*SESSÃO SERVIÇOS*/
+
+.services{
+    background:#111;
+    color:#fff;
+}
+.services .title::before{
+    background:#fff;
+}
+.services .title::after{
+    background:#111;
+    content: "What I offer";}
+.services .serv-content .card{
+    width: calc(30% - 30px);
+    background:#222;
+    text-align: center;
+    border-radius:6px;
+    padding: 60px 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+}
+.services .serv-content .card:hover{
+    background:#00804b;
+}
+.services .serv-content .card .box{
+    transition: all 0.3s ease;
+}
+.services .serv-content .card:hover .box{
+    transform: scale(1.05);
+}
+.services .serv-content .card ion-icon{
+    font-size:70px;
+    color:#00804b;    
+}
+.services .serv-content .card:hover ion-icon{
+    color:#fff;
+}
+.services .serv-content .card .text{
+    font-size:25px;
+    font-weight:500;
+    margin: 10px 0 7px 0;
+}
+.atencao{
+    color:#b7d411;
+    font-size:20px;
+    font-weight:500;
+    height:20px;
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+};
+
+/*SESSÃO ESPECIALIDADES*/
+
+.skills .title::after{
+    content:"Que faço";
+
+
+}
+.skills .skills-content .column{
+    width: calc(50% - 30px);
+}
+.skills .skills-content .left .text{
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.skills .skills-content .left p{
+    text-align:justify;
+}
+.skills .skills-content .left a{
+    display: inline-block;
+    background:#00804b;
+    color:#fff;
+    font-size:18px;
+    font-weight:500;
+    padding: 8px 16px;
+    margin-top: 20px;
+    border-radius:6px;
+    border: 2px solid #00804b;
+    transition: all 0.3s ease;
+}
+.skills .skills-content .left a:hover{
+    color:#00804b;
+    background:none;
+}
+
+.skills .skills-content .right .bars{
+    margin-bottom:15px;
+}
+.skills .skills-content .right .info{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.skills .skills-content .right span{
+    font-weight:500;
+    font-size:18px;
+}
+.skills .skills-content .right .line{
+    width:100%;
+    height: 5px;
+    background:#ccc;
+    position:relative;
+}
+.skills .skills-content .right .line::before{
+    content:"";
+    position:absolute;
+    height:100%;
+    top:0;
+    left:0;
+    background:#00804b;
+}
+.skills .skills-content .right .html::before{
+    width:93%;
+}
+.skills .skills-content .right .css::before{
+    width:70%;
+}
+.skills .skills-content .right .js::before{
+    width:50%;
+}
+.skills .skills-content .right .php::before{
+    width:15%;
+}
+.skills .skills-content .right .mysql::before{
+    width:15%;
+}
+
+
+/*SESSÃO CONTATO*/
+
+.contact{
+    background:#222;
+    padding-bottom: 150px;
+}
+.contact .title{
+    color:#fff
+}
+.contact .title::before{
+    background:#fff;
+} 
+.contact .title::after{
+    content: "Talk to me";
+    background:#222
+}   
+.contact .contact-content .column{
+    width: calc(50% - 30px);
+}
+.contact .contact-content{
+    align-items: flex-start;
+}
+.contact .contact-content .left p{
+    text-align: justify;
+}
+.contact .contact-content .text{
+    font-size:20px;
+    font-weight:500;
+    margin-bottom:10px;
+    color:#fff
+}
+.contact .contact-content .left  p{
+    color:#fff
+}
+.contact .contact-content .left .icons{
+    margin-bottom:10px 0;
+}
+.contact .contact-content .row{
+    display:flex;
+    height: 65px;
+    align-items:center;
+}
+.contact .contact-content .row .info{
+    margin-left:30px;
+}
+.contact .contact-content .row .info .head{
+    font-weight:500;
+}
+.contact .contact-content .row .info .sub-title{
+    color:#fff;
+}
+
+.contact .contact-content .row ion-icon{
+    font-size:25px;
+    color:#00804b;
+}
+.contact .right form .fields{
+    display:flex;
+}
+.contact .right form .fields,
+.contact .right form .fields .field {
+    width: 100%;
+    height:40px;
+    margin-bottom:15px;
+}
+.contact .right form .field input{
+    width:100%;
+    height:100%;
+    border: 1px solid #ccc;
+    border-radius:6px;
+    outline: none;
+    padding: 10px 10px;
+    font-size:15px;
+    font-family: "roboto", sans-serif;
+}
+.contact .right .fields .name input{
+    width:97%;
+}
+
+.contact .rigtht form .name{
+   margin-right:10px;
+}
+
+ .contact .rigtht form .textarea{
+    width:100%;
+    height: 80px;    
+ }
+ .contact .right form .textarea textarea{
+    margin-top:10px;
+    resize:none;
+    width:100%;
+    height:80px;
+    border: 1px solid #ccc;
+    border-radius:6px;
+    outline: none;
+    padding: 0 15px;
+    font-size:17px;
+    font-family: "roboto", sans-serif;
+    margin:15px 0 10px;
+ }
+ .contact .right form .button{
+     width:170px;
+     height:40px;
+ }
+ .contact .right form .button button{
+     width:100%;
+     height:100%;
+     border: 2px solid #00804b;
+     background:#00804b;
+     color: #fff;
+     font-size:20px;
+     font-weight:500;
+     border-radius:6px;
+     padding:8px 16px;
+     cursor:pointer;
+     transition: all 0.3s ease;
+ }
+ .contact .right form .button button:hover{
+     color:#00804b;
+     background:none;   
+ }
+ 
+/*sessão footer*/
+
+footer { 
+    padding: 20px 23px;
+    background:rgba(34, 34, 34, 0.897);
+    color:#fff;
+    text-align:center;
+}
+footer span a {
+    color:#00804b;
+    text-decoration: none;
+}
+footer span a:hover{
+    text-decoration:underline;
+}
+/*RESPONSIVO*/
+
+@media (max-width:1300px){
+    .navbar .max-width{
+        margin: left 0px;
+    }
+    /* Modificar o link */
+    #whatsapp-icon{
+        right:13px;
+    }
+
+    /* Modificar imagem do link*/
+    #whatsapp-icon img{
+        bottom: 100px; /* Posição alternativa para telas menores */
+        right: 1px;
+        width: 50px; /* Tamanho alternativo para telas menores */
+        height: 50px;
+    }
+    .scroll-up-btn{
+        right:20px;
+        height:40px;
+        width:40px;
+        margin-bottom:7px;
+    }
+}
+@media (max-width:1104px){
+    .about .about-content .left img{
+        width:350px;
+        height:350px;
+    }
+    /* Modificar o link */
+    #whatsapp-icon{
+        right:13px;
+    }
+
+    /* Modificar imagem do link*/
+    #whatsapp-icon img{
+        bottom: 100px; /* Posição alternativa para telas menores */
+        right: 1px;
+        width: 50px; /* Tamanho alternativo para telas menores */
+        height: 50px;
+    }
+    .scroll-up-btn{
+        right:20px;
+        height:40px;
+        width:40px;
+        margin-bottom:7px;
+    }
+}
+@media (max-width:991px){
+        .navbar .max-width{
+            padding:0 50px ;
+    }
+    /* Modificar o link */
+    #whatsapp-icon{
+        right:13px;
+    }
+
+    /* Modificar imagem do link*/
+    #whatsapp-icon img{
+        bottom: 100px; /* Posição alternativa para telas menores */
+        right: 1px;
+        width: 50px; /* Tamanho alternativo para telas menores */
+        height: 50px;
+    }
+    .scroll-up-btn{
+        right:20px;
+        height:40px;
+        width:40px;
+        margin-bottom:7px;
+    }
+}
+@media (max-width:960px){
+    .max-width{ 
+        max-width: 800px;       
+        padding:0 50px;    
+    }
+    .menu-btn{
+        display: block;
+        z-index: 999;
+    }
+    .navbar .menu{
+        position: fixed;
+        width: 100%;
+        height:100vh;   
+        left:-100%;
+        top:0;
+        background:#111;
+        padding-top:80px;
+        text-align: center;
+        transition: all 0.3s ease;
+    }
+    .navbar .menu.active{
+        left:0
+    }
+    .navbar .menu li{
+        display:block;
+    }
+    .navbar .menu li a {
+        display: inline-block;
+        margin: 20px 0;
+        font-size: 25px;
+    }
+    .home .home-content .text-2{
+        font-size: 60px;       
+    }
+    .home .home-content .text-3{
+        font-size: 30px;
+    }
+    .about .about-content .column{
+        width:50%
+    } 
+    .about .about-content .left {
+        display:flex;
+        justify-content:center;
+        margin: 0 auto 60px
+    } 
+    .about .about-content .right {
+        flex: 100% 
+    }
+    .services .serv-content .card{
+        width: calc(50% - 10px);
+        margin-bottom:20px;
+    }
+    .skills .skills-content .column,
+    .contact .contact-content .column{
+        width:100%;     
+    }
+    .skills .skills-content .left a {
+        margin-bottom:25px
+
+    }
+        /* Modificar o link */
+        #whatsapp-icon{
+            right:13px;
+        }
+    
+        /* Modificar imagem do link*/
+        #whatsapp-icon img{
+            bottom: 100px; /* Posição alternativa para telas menores */
+            right: 1px;
+            width: 50px; /* Tamanho alternativo para telas menores */
+            height: 50px;
+        }
+        .scroll-up-btn{
+            right:17px;
+            height:40px;
+            width:40px;
+            margin-bottom:2px;
+        }    
+      
+}
+@media (max-width:690px){
+    .home .home-content .text-2{
+        font-size: 60px;       
+    }
+    .home .home-content .text-3{
+        font-size: 30px;
+    }
+    .services .serv-content .card{
+        width: 100%
+    }
+    .about .about-content .right .perfil-externo{
+        display: flex;
+        flex-direction: column;  /* Coloca os links em uma coluna vertical */
+        align-items: center;     /* Centraliza os links horizontalmente */
+        text-align: center;
+          /* Centraliza o texto dentro dos links */
+        }
+      .about .about-content .right .perfil-externo .cv-download {
+            padding:10px ;
+        }
+      .about .about-content .right .perfil-externo .cv-download,
+      .about .about-content .right .perfil-externo .btn-linkedin,
+      .about .about-content .right .perfil-externo .btn-github{
+        margin-top:25px;
+        }
+}      
+   
+@media (max-width:560px){
+    .home .home-content .text-2{
+        font-size: 40px;       
+    }
+    .home .home-content .text-3{
+        font-size: 25px;
+    }
+         
+  .about .about-content .right .perfil-externo{
+    display: flex;
+    flex-direction: column;  /* Coloca os links em uma coluna vertical */
+    align-items: center;     /* Centraliza os links horizontalmente */
+    text-align: center;
+      /* Centraliza o texto dentro dos links */
+    }
+  .about .about-content .right .perfil-externo .cv-download {
+        padding:10px ;
+    }
+  .about .about-content .right .perfil-externo .cv-download,
+  .about .about-content .right .perfil-externo .btn-linkedin,
+  .about .about-content .right .perfil-externo .btn-github{
+    margin-top:20px;
+    }
+}
