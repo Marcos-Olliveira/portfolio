@@ -37,7 +37,7 @@ Este portfólio é uma vitrine do meu trabalho como desenvolvedor front-end. Des
 
 **1. Clone o repositório:**
 ```bash
-git clone https://github.com/Marcos-Olliveira/Portifolio.git
+https://github.com/Marcos-Olliveira/portfolio.git
 ```
 
 **2. Navegue até o diretório:**
